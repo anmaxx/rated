@@ -418,11 +418,11 @@ function Hero({ onBook }) {
       {/* carve-out: первый экран (LCP) виден сразу, без входной анимации */}
       <div style={{ position: "relative", zIndex: 1, flex: "1 1 auto", width: "100%", maxWidth: MAXW, margin: "0 auto", padding: "150px 32px 60px", display: "flex", flexDirection: "column", justifyContent: "center" }}>
         <motion.div {...entry(0)} style={{ marginBottom: "26px" }}><Kicker index="ТОП-10" label="Тату-мастеров Москвы 2023" /></motion.div>
-        <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--bone)", textTransform: "uppercase", fontSize: "clamp(46px, 7vw, 104px)", lineHeight: 0.9, letterSpacing: "-0.01em", margin: 0 }}>
-          Авторские<br />татуировки<span style={{ color: "var(--accent)" }}>.</span>
+        <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--bone)", textTransform: "uppercase", fontSize: "min(clamp(46px, 7vw, 104px), calc((100vw - 64px) / 9.5))", lineHeight: 0.9, letterSpacing: "-0.01em", margin: 0 }}>
+          Профессиональные<br />татуировки<span style={{ color: "var(--accent)" }}>.</span>
         </h1>
         <motion.div {...entry(1)} style={{ fontFamily: "var(--font-body)", fontSize: "14px", fontWeight: 600, letterSpacing: "0.18em", textTransform: "uppercase", color: "var(--text-muted)", marginTop: "20px" }}>
-          — от мастера Тимура Тэда
+          — от мастера Тэда
         </motion.div>
         <motion.div {...entry(2)} style={{ display: "flex", flexWrap: "wrap", gap: "36px", alignItems: "flex-end", justifyContent: "space-between", marginTop: "36px" }}>
           <p style={{ fontSize: "var(--fs-lead)", color: "var(--gray-200)", maxWidth: "42ch", lineHeight: 1.55, margin: 0 }}>
