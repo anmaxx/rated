@@ -419,14 +419,14 @@ function Hero({ onBook }) {
       <div style={{ position: "relative", zIndex: 1, flex: "1 1 auto", width: "100%", maxWidth: MAXW, margin: "0 auto", padding: "150px 32px 60px", display: "flex", flexDirection: "column", justifyContent: "center" }}>
         <motion.div {...entry(0)} style={{ marginBottom: "26px" }}><Kicker index="ТОП-10" label="Тату-мастеров Москвы 2023" /></motion.div>
         <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--bone)", textTransform: "uppercase", fontSize: "clamp(46px, 7vw, 104px)", lineHeight: 0.9, letterSpacing: "-0.01em", margin: 0 }}>
-          Элитные<br />татуировки<span style={{ color: "var(--accent)" }}>.</span>
+          Авторские<br />татуировки<span style={{ color: "var(--accent)" }}>.</span>
         </h1>
         <motion.div {...entry(1)} style={{ fontFamily: "var(--font-body)", fontSize: "14px", fontWeight: 600, letterSpacing: "0.18em", textTransform: "uppercase", color: "var(--text-muted)", marginTop: "20px" }}>
           — от мастера Тимура Тэда
         </motion.div>
         <motion.div {...entry(2)} style={{ display: "flex", flexWrap: "wrap", gap: "36px", alignItems: "flex-end", justifyContent: "space-between", marginTop: "36px" }}>
           <p style={{ fontSize: "var(--fs-lead)", color: "var(--gray-200)", maxWidth: "42ch", lineHeight: 1.55, margin: 0 }}>
-            Авторские татуировки в центре Москвы. Реализм, графика, орнаменты — каждая работа создаётся лично под клиента.
+            Студия в центре Москвы. Реализм, графика, орнаменты — каждая работа создаётся лично под клиента.
           </p>
           <div style={{ display: "flex", gap: "14px", flexWrap: "wrap" }}>
             <Button variant="primary" size="lg" onClick={onBook} iconRight="fas fa-arrow-right">Записаться</Button>
