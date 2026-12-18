@@ -470,7 +470,16 @@ function About() {
             Tattoo master · с 2015
           </div>
           <img src="./assets/img/about-master-work.webp" alt="Тимур Тэд за работой — Rated Tattoo"
-            width={640} height={425} style={{ width: "100%", height: "auto", display: "block" }} />
+            width={640} height={425} style={{
+              display: "block", width: "min(112%, 640px)", height: "auto",
+              position: "relative", left: "50%", transform: "translateX(-50%)",
+              filter: "grayscale(0.82) contrast(1.08) brightness(0.78)",
+              maskImage: `
+                linear-gradient(to right, transparent, #000 16%, #000 78%, transparent),
+                linear-gradient(to bottom, transparent, #000 14%, #000 74%, transparent),
+                radial-gradient(ellipse 68% 72% at 46% 48%, #000 36%, rgba(0,0,0,0.8) 64%, transparent 100%)`,
+              maskComposite: "intersect",
+            }} />
         </motion.div>
 
         {/* ----- profile copy ----- */}
