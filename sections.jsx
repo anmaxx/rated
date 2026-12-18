@@ -469,15 +469,8 @@ function About() {
           <div className="rt-edge-label" style={{ position: "absolute", left: "-30px", top: "50%", transform: "translateY(-50%) rotate(180deg)", writingMode: "vertical-rl", zIndex: 2, fontFamily: "var(--font-body)", fontSize: "11px", letterSpacing: "0.32em", textTransform: "uppercase", color: "var(--text-faint)" }}>
             Tattoo master · с 2015
           </div>
-          {/* Фон у фото вырезан (webp с альфой) — мастер стоит прямо на фоне
-              секции, без прямоугольной подложки. Потому ни overflow, ни cover. */}
-          <div style={{ position: "relative" }}>
-            {/* Растворяем прямые кромки в фоне секции: низ (подлокотник) и левый
-                край (коробка) упираются в край кадра прямым резом. Две маски,
-                пересечение — гаснет там, где гасит любая. Контур головы и плеч
-                уже вырезан в самом webp, его маски не трогают. */}
-            <img src="./assets/img/about-master-work.webp" alt="Тимур Тэд за работой — Rated Tattoo" style={{ width: "100%", height: "auto", display: "block", filter: "grayscale(0.55) contrast(1.05) brightness(0.85)", WebkitMaskImage: "linear-gradient(to bottom, #000 78%, transparent 98%), linear-gradient(to right, transparent 1%, #000 13%)", maskImage: "linear-gradient(to bottom, #000 78%, transparent 98%), linear-gradient(to right, transparent 1%, #000 13%)", WebkitMaskComposite: "source-in", maskComposite: "intersect" }} />
-          </div>
+          <img src="./assets/img/about-master-work.webp" alt="Тимур Тэд за работой — Rated Tattoo"
+            width={640} height={425} style={{ width: "100%", height: "auto", display: "block" }} />
         </motion.div>
 
         {/* ----- profile copy ----- */}
